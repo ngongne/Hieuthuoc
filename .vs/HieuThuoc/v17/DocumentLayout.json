@@ -1,0 +1,393 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|c:\\users\\thanh long\\downloads\\nhom3-20250526t140820z-1-001\\nhom3\\hieuthuoc\\thuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:thuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\thuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:thuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themthuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:themthuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themthuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:themthuoc.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:themnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:themnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\suathongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:suathongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\suathongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:suathongtin.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:main.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\sell.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:sell.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\sell.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:sell.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\l\u00EDchuca.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:l\u00EDchuca.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\l\u00EDchuca.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:l\u00EDchuca.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\hoadon.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:hoadon.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\hoadon.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:hoadon.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\danhsachnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:danhsachnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\danhsachnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:danhsachnhanvien.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:dangnhap.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:dangky.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\calam.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:calam.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\calam.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{016AFAEB-E504-404F-9B60-E2718EBB138A}|hi\u1EC7u thu\u1ED1c Healory.vbproj|solutionrelative:calam.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 15,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "suathongtin.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\suathongtin.vb",
+              "RelativeDocumentMoniker": "suathongtin.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\suathongtin.vb",
+              "RelativeToolTip": "suathongtin.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:30:49.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "suathongtin.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\suathongtin.vb",
+              "RelativeDocumentMoniker": "suathongtin.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\suathongtin.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\suathongtin.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:30:48.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "main.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\main.vb",
+              "RelativeDocumentMoniker": "main.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\main.vb",
+              "RelativeToolTip": "main.vb",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwDwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:29:55.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "l\u00EDchuca.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\l\u00EDchuca.vb",
+              "RelativeDocumentMoniker": "l\u00EDchuca.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\l\u00EDchuca.vb",
+              "RelativeToolTip": "l\u00EDchuca.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:29:37.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "l\u00EDchuca.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\l\u00EDchuca.vb",
+              "RelativeDocumentMoniker": "l\u00EDchuca.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\l\u00EDchuca.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\l\u00EDchuca.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:29:36.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "hoadon.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\hoadon.vb",
+              "RelativeDocumentMoniker": "hoadon.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\hoadon.vb",
+              "RelativeToolTip": "hoadon.vb",
+              "ViewState": "AgIAAB0AAAAAAAAAAAAgwBsAAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:29:24.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "hoadon.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\hoadon.vb",
+              "RelativeDocumentMoniker": "hoadon.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\hoadon.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\hoadon.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:29:22.889Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "danhsachnhanvien.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\danhsachnhanvien.vb",
+              "RelativeDocumentMoniker": "danhsachnhanvien.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\danhsachnhanvien.vb",
+              "RelativeToolTip": "danhsachnhanvien.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:29:04.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "danhsachnhanvien.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\danhsachnhanvien.vb",
+              "RelativeDocumentMoniker": "danhsachnhanvien.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\danhsachnhanvien.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\danhsachnhanvien.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:29:03.338Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "dangnhap.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangnhap.vb",
+              "RelativeDocumentMoniker": "dangnhap.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangnhap.vb",
+              "RelativeToolTip": "dangnhap.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:28:52.133Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "dangnhap.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangnhap.vb",
+              "RelativeDocumentMoniker": "dangnhap.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\dangnhap.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\dangnhap.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:28:49.839Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "calam.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\calam.vb",
+              "RelativeDocumentMoniker": "calam.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\calam.vb",
+              "RelativeToolTip": "calam.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:28:11.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "calam.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\calam.vb",
+              "RelativeDocumentMoniker": "calam.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\calam.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\calam.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-03T11:28:07.255Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "dangky.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangky.vb",
+              "RelativeDocumentMoniker": "dangky.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangky.vb",
+              "RelativeToolTip": "dangky.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-30T14:15:36.402Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "dangky.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\dangky.vb",
+              "RelativeDocumentMoniker": "dangky.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\dangky.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\dangky.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-30T14:15:34.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "thuoc.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\thuoc.vb",
+              "RelativeDocumentMoniker": "thuoc.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\thuoc.vb",
+              "RelativeToolTip": "thuoc.vb",
+              "ViewState": "AgIAABoAAAAAAAAAAAAAwAQAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-30T14:07:16.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "thuoc.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\thuoc.vb",
+              "RelativeDocumentMoniker": "thuoc.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\thuoc.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\thuoc.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-30T14:07:14.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "themthuoc.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themthuoc.vb",
+              "RelativeDocumentMoniker": "themthuoc.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themthuoc.vb",
+              "RelativeToolTip": "themthuoc.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-30T13:53:55.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "themthuoc.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themthuoc.vb",
+              "RelativeDocumentMoniker": "themthuoc.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\themthuoc.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\themthuoc.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-30T13:53:52.566Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "themnhanvien.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themnhanvien.vb",
+              "RelativeDocumentMoniker": "themnhanvien.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themnhanvien.vb",
+              "RelativeToolTip": "themnhanvien.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAACUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-26T14:00:28.088Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "themnhanvien.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\themnhanvien.vb",
+              "RelativeDocumentMoniker": "themnhanvien.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\themnhanvien.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\themnhanvien.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-26T14:00:25.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "sell.vb",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\sell.vb",
+              "RelativeDocumentMoniker": "sell.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\sell.vb",
+              "RelativeToolTip": "sell.vb",
+              "ViewState": "AgIAAHkAAAAAAAAAAADwv4cAAACYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-26T13:30:44.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "sell.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\sell.vb",
+              "RelativeDocumentMoniker": "sell.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\sell.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\sell.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-26T13:30:43.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "main.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\HieuThuoc\\main.vb",
+              "RelativeDocumentMoniker": "main.vb",
+              "ToolTip": "C:\\Users\\THANH LONG\\Downloads\\nhom3-20250526T140820Z-1-001\\nhom3\\Healory\\main.vb [Design]",
+              "RelativeToolTip": "..\\Healory\\main.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-05-25T03:48:44.38Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
